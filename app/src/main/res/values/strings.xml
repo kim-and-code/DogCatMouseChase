@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Dog Cat Mouse Chase</string>
+    <string name="high_score">High Score:\u0020</string>
+    <string name="default_high_score">High Score</string>
+</resources>

@@ -14,7 +14,7 @@ A 2D Android chase game developed in Java using SurfaceView
 ## Features
 
 - Chase and escape gameplay
-- Touch control for player movement
+- Touch controls for player movement (draggable and resizable during gameplay)
 - Sprite animations
 - High score
 
@@ -57,3 +57,7 @@ There are 3 ways to run the app:
 - Built a custom game loop
 - Used SurfaceView and Canvas for rendering
 - Went through the full project lifecycle from idea to deployment
+
+## Future Improvements
+
+- Add a settings screen to customize touch controls before starting the game
